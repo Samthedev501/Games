@@ -1,0 +1,6 @@
+{
+  "name": "WHOT FRAUD — The House Always Wins",
+  "description": "A satirical Nigerian Whot card game where you follow authentic rules while The House cheats overtly and logs deadpan bureaucratic excuses in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
